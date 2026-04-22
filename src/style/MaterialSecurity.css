@@ -1,0 +1,499 @@
+.material-security-page .ms-container {
+  padding: 20px;
+}
+
+.material-security-page .ms-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.material-security-page .ms-hero h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 2rem;
+}
+
+.material-security-page .ms-hero p {
+  margin: 6px 0 0;
+  color: #a5bfd2;
+  max-width: 760px;
+}
+
+.material-security-page .ms-top-btn,
+.material-security-page .ms-btn,
+.material-security-page .ms-search button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.material-security-page .ms-top-btn,
+.material-security-page .ms-btn.primary,
+.material-security-page .ms-search button {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+  color: #fff;
+}
+
+.material-security-page .ms-btn.ghost {
+  background: #0ea5e9;
+  color: #042f49;
+}
+
+.material-security-page .ms-btn.reject {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.material-security-page .ms-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.material-security-page .ms-stat,
+.material-security-page .ms-panel {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.material-security-page .ms-stat h4,
+.material-security-page .ms-panel h3,
+.material-security-page .ms-full h4 {
+  margin: 0 0 8px;
+  color: #cbd5e1;
+}
+
+.material-security-page .ms-stat p {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.material-security-page .ms-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 12px;
+}
+
+.material-security-page .ms-search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.material-security-page .ms-search input,
+.material-security-page .ms-card-block input,
+.material-security-page .ms-card-block select,
+.material-security-page .ms-item-table input {
+  width: 100%;
+  background: #111827;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: #f8fafc;
+  padding: 10px;
+}
+
+.material-security-page .ms-message {
+  margin: 8px 0;
+  background: rgba(14, 165, 233, 0.14);
+  color: #bae6fd;
+  padding: 9px;
+  border-radius: 8px;
+}
+
+.material-security-page .ms-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.material-security-page .ms-card-block {
+  display: grid;
+  gap: 4px;
+}
+
+.material-security-page .ms-card-block label {
+  color: #93c5fd;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.material-security-page .ms-full,
+.material-security-page .ms-actions,
+.material-security-page .ms-summary-row {
+  grid-column: 1 / -1;
+}
+
+.material-security-page .ms-item-list {
+  display: grid;
+  gap: 8px;
+}
+
+.material-security-page .ms-item-row,
+.material-security-page .ms-queue-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 10px;
+  align-items: center;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.material-security-page .ms-queue {
+  display: grid;
+  gap: 8px;
+}
+
+.material-security-page .ms-queue-row {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.material-security-page .ms-queue-row strong,
+.material-security-page .ms-item-row span,
+.material-security-page .ms-summary-row strong {
+  color: #f8fafc;
+}
+
+.material-security-page .ms-queue-row p,
+.material-security-page .ms-summary-row,
+.material-security-page .material-security-denied {
+  color: #a5bfd2;
+}
+
+.material-security-page .ms-chip {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.material-security-page .ms-chip.pending-at-security {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+}
+
+.material-security-page .ms-chip.pending-admin-approval {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+.material-security-page .ms-chip.outward-cleared {
+  background: rgba(14, 165, 233, 0.2);
+  color: #7dd3fc;
+}
+
+.material-security-page .ms-chip.closed,
+.material-security-page .ms-chip.returned-inward {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+}
+
+.material-security-page .ms-chip.rejected-by-admin {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.material-security-page .ms-chip.exception---partial-return,
+.material-security-page .ms-chip.exception---damaged-return,
+.material-security-page .ms-chip.exception---not-returned {
+  background: rgba(244, 63, 94, 0.2);
+  color: #fecdd3;
+}
+
+.material-security-page .ms-chip.escalated {
+  background: rgba(124, 58, 237, 0.2);
+  color: #ddd6fe;
+}
+
+.material-security-page .ms-item-table-wrap {
+  overflow-x: auto;
+}
+
+.material-security-page .ms-item-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.material-security-page .ms-item-table th,
+.material-security-page .ms-item-table td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+  color: #e5e7eb;
+}
+
+.material-security-page .ms-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.material-security-denied {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.material-security-page:not(.dark-mode) .ms-hero h2 {
+  color: #0f172a;
+}
+
+.material-security-page:not(.dark-mode) .ms-hero p,
+.material-security-page:not(.dark-mode) .ms-queue-row p,
+.material-security-page:not(.dark-mode) .ms-summary-row {
+  color: #475569;
+}
+
+.material-security-page:not(.dark-mode) .ms-stat,
+.material-security-page:not(.dark-mode) .ms-panel {
+  background: #ffffff;
+  border-color: #e5e7eb;
+}
+
+.material-security-page:not(.dark-mode) .ms-stat h4,
+.material-security-page:not(.dark-mode) .ms-panel h3,
+.material-security-page:not(.dark-mode) .ms-full h4 {
+  color: #334155;
+}
+
+.material-security-page:not(.dark-mode) .ms-stat p,
+.material-security-page:not(.dark-mode) .ms-queue-row strong,
+.material-security-page:not(.dark-mode) .ms-item-row span,
+.material-security-page:not(.dark-mode) .ms-summary-row strong,
+.material-security-page:not(.dark-mode) .ms-item-table th,
+.material-security-page:not(.dark-mode) .ms-item-table td {
+  color: #0f172a;
+}
+
+.material-security-page:not(.dark-mode) .ms-search input,
+.material-security-page:not(.dark-mode) .ms-card-block input,
+.material-security-page:not(.dark-mode) .ms-card-block select,
+.material-security-page:not(.dark-mode) .ms-item-table input,
+.material-security-page:not(.dark-mode) .ms-item-row,
+.material-security-page:not(.dark-mode) .ms-queue-row {
+  background: #f8fafc;
+  border-color: #d1d5db;
+  color: #0f172a;
+}
+
+@media (max-width: 1080px) {
+  .material-security-page .ms-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 740px) {
+  .material-security-page .ms-hero {
+    flex-direction: column;
+  }
+  .material-security-page .ms-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .material-security-page .ms-search,
+  .material-security-page .ms-actions {
+    flex-direction: column;
+  }
+}
+
+/* ─── Material Reports page specific ─────────────────────────────────── */
+
+.material-security-page .ms-card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #93c5fd;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.material-security-page .mr-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.material-security-page .mr-filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.material-security-page .mr-filter-field label {
+  color: #93c5fd;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.material-security-page .mr-filter-field input,
+.material-security-page .mr-filter-field select {
+  background: #111827;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: #f8fafc;
+  padding: 8px 10px;
+  font-size: 0.87rem;
+}
+
+.material-security-page .mr-filter-field input::placeholder {
+  color: #64748b;
+}
+
+.material-security-page .mr-status-filter {
+  margin-bottom: 12px;
+}
+
+.material-security-page .mr-status-label {
+  display: block;
+  color: #93c5fd;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.material-security-page .mr-status-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.material-security-page .mr-status-chip {
+  border: 1px solid #475569;
+  border-radius: 999px;
+  background: transparent;
+  color: #94a3b8;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.material-security-page .mr-status-chip.active {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fb923c;
+  border-color: #fb923c;
+}
+
+.material-security-page .mr-filter-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.material-security-page .mr-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.material-security-page .mr-panel-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #93c5fd;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.material-security-page .ms-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #1e293b;
+  margin-top: 10px;
+}
+
+.material-security-page .ms-page-btn {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #94a3b8;
+  padding: 6px 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.material-security-page .ms-page-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.material-security-page .ms-page-info {
+  font-size: 0.84rem;
+  color: #94a3b8;
+}
+
+.material-security-page .ms-error {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+  border-radius: 8px;
+  padding: 9px 12px;
+  margin: 8px 0;
+}
+
+.material-security-page .ms-empty {
+  color: #64748b;
+  padding: 18px 0;
+  text-align: center;
+}
+
+.material-security-page .ms-challan-badge {
+  font-family: monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #7dd3fc;
+}
+
+.material-security-page .ms-overdue-text {
+  color: #fca5a5;
+  font-weight: 600;
+}
+
+/* Light mode overrides for reports */
+.material-security-page:not(.dark-mode) .mr-filter-field input,
+.material-security-page:not(.dark-mode) .mr-filter-field select {
+  background: #f8fafc;
+  border-color: #d1d5db;
+  color: #0f172a;
+}
+
+.material-security-page:not(.dark-mode) .mr-status-chip {
+  border-color: #d1d5db;
+  color: #475569;
+}
+
+.material-security-page:not(.dark-mode) .ms-page-btn {
+  background: #f1f5f9;
+  border-color: #d1d5db;
+  color: #475569;
+}
+
+.material-security-page:not(.dark-mode) .ms-challan-badge {
+  color: #0369a1;
+}
+
+@media (max-width: 740px) {
+  .material-security-page .mr-filter-grid {
+    grid-template-columns: 1fr;
+  }
+  .material-security-page .mr-filter-actions {
+    flex-direction: column;
+  }
+}
